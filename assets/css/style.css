@@ -35,7 +35,7 @@ a {
   align-items: flex-start;
   gap: 40px;
   margin-bottom: 64px;
-  padding-bottom: 52px;
+  padding-bottom: 32px; /* was 52px: reduced gap between links/avatar and divider */
   border-bottom: 1px solid #e8e8e8;
 }
 
@@ -64,6 +64,19 @@ a {
   margin: 0 0 20px;
   font-size: 0.95rem;
   font-weight: 400;
+}
+
+/* Research topic line under the role; tightens the gap after .role */
+.profile-info .role:has(+ .research) {
+  margin-bottom: 3px;
+}
+
+.profile-info .research {
+  color: #777;
+  margin: 0 0 20px;
+  line-height: 1.4;
+  font-size: 0.88rem;
+  font-weight: 500;
 }
 
 .profile-info .links {
@@ -347,6 +360,20 @@ section h2 {
   color: #555;
   margin-bottom: 3px;
   font-weight: 500;
+}
+
+/* Tighten the gap between .exp-role and the keyword line below it */
+.exp-role:has(+ .exp-keywords) {
+  margin-bottom: 3px;
+}
+
+.exp-keywords {
+  font-size: 0.8rem;
+  color: #555;
+  line-height: 1.4;
+  margin-bottom: 4px;
+  font-weight: 500;
+  font-style: italic;
 }
 
 .exp-desc {

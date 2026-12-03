@@ -16,11 +16,13 @@
 <link rel="canonical" href="http://localhost:4000/" />
 <meta property="og:url" content="http://localhost:4000/" />
 <meta property="og:site_name" content="T-Kay Yoo" />
+<meta property="og:image" content="http://localhost:4000/assets/img/avatar_v2.jpg" />
 <meta property="og:type" content="website" />
-<meta name="twitter:card" content="summary" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="http://localhost:4000/assets/img/avatar_v2.jpg" />
 <meta name="twitter:title" content="T-Kay Yoo" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebSite","description":"Personal website","headline":"T-Kay Yoo","name":"T-Kay Yoo","url":"http://localhost:4000/"}</script>
+{"@context":"https://schema.org","@type":"WebSite","description":"Personal website","headline":"T-Kay Yoo","image":"http://localhost:4000/assets/img/avatar_v2.jpg","name":"T-Kay Yoo","url":"http://localhost:4000/"}</script>
 <!-- End Jekyll SEO tag -->
 
   <link type="application/atom+xml" rel="alternate" href="http://localhost:4000/feed.xml" title="T-Kay Yoo" />
@@ -30,13 +32,14 @@
 
   <!-- Profile -->
   <section class="profile">
-    <img src="/assets/img/avatar.jpg" alt="Tae Koan Yoo" class="avatar">
+    <img src="/assets/img/avatar_v2.jpg" alt="Tae Koan Yoo" class="avatar">
     <div class="profile-info">
       <h1>Tae Koan Yoo</h1>
       <p class="role">Senior Research Engineer · NHN Corporation</p>
+      <p class="research">Multimodal Representation Learning &amp; Generative Models</p>
       <div class="links">
         <a href="mailto:tk.yoo@g.skku.edu">Email</a>
-        <a href="/assets/cv/2026_v6.pdf" download>Resume</a>
+        <a href="/assets/cv/2026_v10.pdf" download>Resume</a>
         <a href="https://tkayyoo.tistory.com/1" target="_blank" rel="noopener">Blog</a>
         <a href="https://www.linkedin.com/in/tkayyoo/" target="_blank" rel="noopener">LinkedIn</a>
         <a href="https://openreview.net/profile?id=%7ETaekoan_Yoo1" target="_blank" rel="noopener">OpenReview</a>
@@ -51,18 +54,19 @@
     <h2>About</h2>
     <div class="about-text">
       <p>
-        I am a Senior Research Engineer in the Multi-modal Development Team at
-        <a href="https://www.nhn.com/en-US" target="_blank" rel="noopener">NHN Corporation</a>,
+        I am a Senior Research Engineer in the Multi-modal AI Team at
+        <a href="https://www.nhn.com/en-US/company" target="_blank" rel="noopener">NHN Corporation</a>,
         where I lead research and development on generative AI for music and visual content creation.
         Prior to NHN, I was a Research Engineer at <a href="https://www.hyundai.com/worldwide/en" target="_blank" rel="noopener">Hyundai Motor Company</a>, working on
         camera–LiDAR fusion for autonomous driving perception.
+        I received my B.S. and M.S. from <a href="https://www.skku.edu/eng/index.do" target="_blank" rel="noopener">Sungkyunkwan University</a>.
       </p>
       <p>
         My research interests lie in understanding the fundamental principles underlying relationships across
         visual and other modalities. I am particularly interested in <strong>representation-level alignment</strong>
         beyond explicit cross-modal matching, and in using such aligned representations to build
-        <strong>controllable generative models</strong> toward multimodal world foundation models.
-        I received my M.S. in Electrical and Computer Engineering from <a href="https://www.skku.edu/eng/index.do" target="_blank" rel="noopener">Sungkyunkwan University</a>.
+        <strong>controllable generative models</strong> toward <strong>multimodal world foundation models</strong>.
+        <a href="https://tkayyoo.tistory.com/category/Personal%20Space%20%5BEng%5D/Essays" target="_blank" rel="noopener">Related essays</a> can be found on my blog.
       </p>
     </div>
   </section>
@@ -74,16 +78,35 @@
 
       <li class="pub-item">
         <div class="pub-thumb">
+          <img src="/assets/img/papers/phystrace.png" alt="PhysTrace thumbnail">
+        </div>
+        <div class="pub-body">
+          <div class="pub-title">PhysTrace: Interpretable Temporal Evaluation of Physical Consistency in Video Generative Models</div>
+          <div class="pub-authors"><strong>T. K. Yoo</strong>, W. K. Jung, K. H. Kim, K. B. Kong</div>
+          <div class="pub-venue"><em>arXiv preprint</em>, 2026, <span class="conf-highlight">Under Review</span><span class="additional-badge">Independent</span></div>
+          <div class="pub-links">
+            <a href="https://phystrace.github.io/PhysTrace.io/" target="_blank" rel="noopener">Project</a>
+            <a href="https://arxiv.org/abs/2610.31429" target="_blank" rel="noopener">arXiv</a>
+            <a href="https://github.com/PhysTrace/PhysTrace" target="_blank" rel="noopener">Code</a>
+          </div>
+        </div>
+      </li>
+
+      <li class="pub-item">
+        <div class="pub-thumb">
           <img src="/assets/img/papers/pads-tal.png" alt="PADS-TAL thumbnail">
         </div>
         <div class="pub-body">
-          <div class="pub-title">PADS-TAL: Padding Annealed Diffusion Sampling in Text-Aware Latent Space for Robust and Diverse Text-to-Music Generation</div>
+          <div class="pub-title">PADS-TAL: Padding-Annealed Diffusion Sampling in Text-Aware Latent Space for Robust and Diverse Text-to-Music Generation</div>
           <div class="pub-authors"><strong>T. K. Yoo</strong>, W. K. Jung, K. H. Kim, K. B. Kong</div>
-          <div class="pub-venue"><span class="conf-highlight">International Conference on Machine Learning (ICML), 2026</span><span class="presenter-badge">Presenter</span></div>
+          <div class="pub-venue"><span class="conf-highlight">International Conference on Machine Learning (ICML), 2026</span><span class="additional-badge">Presenter</span><span class="additional-badge">Independent</span></div>
           <div class="pub-links">
             <a href="https://pads-tal.github.io/PADS-TAL.io/" target="_blank" rel="noopener">Project</a>
+            <a href="https://proceedings.mlr.press/v306/yoo26a.html" target="_blank" rel="noopener">PMLR</a>
             <a href="https://openreview.net/forum?id=c0iisI5tJj" target="_blank" rel="noopener">OpenReview</a>
             <a href="https://github.com/PADS-TAL/PADS-TAL" target="_blank" rel="noopener">Code</a>
+            <a href="/assets/pdf/pads-tal-presentation.pdf" download>Slides</a>
+            <a href="https://icml.cc/virtual/2026/poster/62907" target="_blank" rel="noopener">Video</a>
           </div>
         </div>
       </li>
@@ -98,6 +121,7 @@
           <div class="pub-venue"><em>Master's Thesis, Sungkyunkwan University</em>, 2020</div>
           <div class="pub-links">
             <a href="/assets/pdf/thesis-2020.pdf" target="_blank" rel="noopener">PDF</a>
+            <a href="/assets/pdf/thesis-2020-presentation.pdf" download>Slides</a>
           </div>
         </div>
       </li>
@@ -109,9 +133,11 @@
         <div class="pub-body">
           <div class="pub-title">VLSI Implementation of Area-Efficient Parallelized Neural Network Accelerator Using Hashing Trick</div>
           <div class="pub-authors"><strong>T. K. Yoo</strong>, J. K. Park, J. T. Kim</div>
-          <div class="pub-venue"><em>International SoC Design Conference (ISOCC)</em>, 2019<span class="presenter-badge">Presenter</span></div>
+          <div class="pub-venue"><em>International SoC Design Conference (ISOCC)</em>, 2019<span class="additional-badge">Presenter</span></div>
           <div class="pub-links">
             <a href="/assets/pdf/isocc-2019.pdf" target="_blank" rel="noopener">PDF</a>
+            <a href="/assets/pdf/isocc-2019-presentation.pdf" download>Slides</a>
+            <a href="https://ieeexplore.ieee.org/document/9027759" target="_blank" rel="noopener">IEEE</a>
           </div>
         </div>
       </li>
@@ -123,9 +149,10 @@
         <div class="pub-body">
           <div class="pub-title">Analysis on Accelerating Object Detection in Edge Device with Half-Precision Floating Point</div>
           <div class="pub-authors"><strong>T. K. Yoo</strong>, G. H. Hong, D. K. Shin</div>
-          <div class="pub-venue"><em>Korea Computer Congress (KCC)</em>, 2018<span class="presenter-badge">Presenter</span></div>
+          <div class="pub-venue"><em>Korea Computer Congress (KCC)</em>, 2018<span class="additional-badge">Presenter</span><span class="additional-badge">Award</span></div>
           <div class="pub-links">
-            <a href="/assets/pdf/kcc-2018.pdf" target="_blank" rel="noopener">PDF</a>
+            <a href="/assets/pdf/kcc-2018.pdf" target="_blank" rel="noopener">PDF (Korean)</a>
+            <a href="/assets/pdf/kcc-2018-presentation.pdf" download>Slides</a>
           </div>
         </div>
       </li>
@@ -137,9 +164,10 @@
         <div class="pub-body">
           <div class="pub-title">Optimizing Trim Operations by In-Storage Processing</div>
           <div class="pub-authors"><strong>T. K. Yoo</strong>, K. H. Han, D. K. Shin</div>
-          <div class="pub-venue"><em>Korea Computer Congress (KCC)</em>, 2017<span class="presenter-badge">Presenter</span></div>
+          <div class="pub-venue"><em>Korea Software Congress (KSC)</em>, 2017<span class="additional-badge">Presenter</span><span class="additional-badge">Award</span></div>
           <div class="pub-links">
-            <a href="/assets/pdf/kcc-2017.pdf" target="_blank" rel="noopener">PDF</a>
+            <a href="/assets/pdf/ksc-2017.pdf" target="_blank" rel="noopener">PDF (Korean)</a>
+            <a href="/assets/pdf/ksc-2017-presentation.pdf" download>Slides</a>
           </div>
         </div>
       </li>
@@ -157,7 +185,7 @@
       </li>
 
       <li class="patent-item">
-        <span><strong>T. K. Yoo</strong>, W. K. Jung, K. H. Kim, "Method and System for Generating Audio Source Incorporating User-Specified Melody Using a Diffusion Model"<span class="patent-tag">KR App. 10-2025-0134391</span></span>
+        <span><strong>T. K. Yoo</strong>, W. K. Jung, K. H. Kim, "Method and System for Generating Audio Source Incorporating User-Specified Melody Using a Diffusion Model"<span class="patent-tag">KR App. 10-2025-0134391</span><span class="patent-tag">US App. 19/810,102</span></span>
       </li>
 
       <li class="patent-item">
@@ -169,15 +197,15 @@
       </li>
 
       <li class="patent-item">
-        <span>J. H. Lim, H. C. Choi, J. H. Kim, <strong>T. K. Yoo</strong>, "Object Recognition Apparatus and Vehicle Having the Same"<a href="https://patents.google.com/patent/US20240046658A1/en?oq=US+2024%2f0046658" target="_blank" rel="noopener"><span class="patent-tag">US 2024/0046658</span></a></span>
+        <span>J. H. Lim, H. C. Choi, J. H. Kim, <strong>T. K. Yoo</strong>, "Object Recognition Apparatus and Vehicle Having the Same"<a href="https://patents.google.com/patent/US12676010B2/en" target="_blank" rel="noopener"><span class="patent-tag">US 12,676,010</span></a></span>
       </li>
 
       <li class="patent-item">
-        <span>J. H. Kim, H. C. Choi, J. H. Lim, <strong>T. K. Yoo</strong>, "Apparatus and Method for Object Recognition"<a href="https://patents.google.com/patent/US20240104935A1/en?oq=US+2024%2f0104935" target="_blank" rel="noopener"><span class="patent-tag">US 2024/0104935</span></a></span>
+        <span>J. H. Kim, H. C. Choi, J. H. Lim, <strong>T. K. Yoo</strong>, "Apparatus and Method for Recognizing an Object"<a href="https://patents.google.com/patent/US12670723B2/en" target="_blank" rel="noopener"><span class="patent-tag">US 12,670,723</span></a></span>
       </li>
 
       <li class="patent-item">
-        <span>J. T. Kim, <strong>T. K. Yoo</strong>, D. Y. Kim, "Neural Network Accelerator Using Double-Stage Weight Sharing"<a href="https://doi.org/10.8080/1020200110520" target="_blank" rel="noopener"><span class="patent-tag">KR 10-2519210</span></a></span>
+        <span>J. T. Kim, <strong>T. K. Yoo</strong>, D. Y. Kim, "Method and Apparatus for Accelerating Artificial Neural Network Using Double-Stage Weight Sharing"<a href="https://patents.google.com/patent/KR102519210B1/en" target="_blank" rel="noopener"><span class="patent-tag">KR 10-2519210</span></a></span>
       </li>
 
     </ul>
@@ -190,10 +218,20 @@
 
       <li class="exp-item">
         <div class="exp-header">
-          <span class="exp-org"><a href="https://www.nhn.com/en-US" target="_blank" rel="noopener" style="text-decoration:none;color:inherit;">NHN Corporation</a></span>
+          <span class="exp-org"><a href="https://tkayyoo.tistory.com/category/Personal%20Space%20%5BEng%5D/Essays" target="_blank" rel="noopener" style="text-decoration:none;color:inherit;">Independent Research</a></span>
+          <span class="exp-period">2025 – Present</span>
+        </div>
+        <div class="exp-keywords">Cross-modal Alignment · Representation Learning · Generative Models</div>
+        <div class="exp-desc">Research on cross-modal relationships — how they structure learned representations and provide signals for understanding and controlling generative models. Led problem formulation, experimental design, implementation, analysis, and manuscript preparation across two projects.</div>
+      </li>
+
+      <li class="exp-item">
+        <div class="exp-header">
+          <span class="exp-org"><a href="https://www.nhn.com/en-US/company" target="_blank" rel="noopener" style="text-decoration:none;color:inherit;">NHN Corporation</a></span>
           <span class="exp-period">2023 – Present</span>
         </div>
-        <div class="exp-role">Senior Research Engineer, Multi-modal Development Team, AI Tech Lab</div>
+        <div class="exp-role">Senior Research Engineer, Multi-modal AI Team, AI Tech Lab</div>
+        <div class="exp-keywords">Generative AI · Diffusion Models · Multimodal Content Generation</div>
         <div class="exp-desc">Generative AI R&amp;D for music and visual content — diffusion-based text-to-music, text-to-image for webtoon character creation. End-to-end production service development with 4 patent applications.</div>
       </li>
 
@@ -203,6 +241,7 @@
           <span class="exp-period">2020 – 2023</span>
         </div>
         <div class="exp-role">Research Engineer, Autonomous Driving SW Team</div>
+        <div class="exp-keywords">Multimodal Perception · 2D Vision · 3D Vision · Sensor Fusion</div>
         <div class="exp-desc">Camera–LiDAR fusion for 3D object detection and road information recognition. Proposed the company's first fusion-based perception method; deployed in production vehicles. 2 registered patents.</div>
       </li>
 
@@ -212,6 +251,7 @@
           <span class="exp-period">2018 – 2020</span>
         </div>
         <div class="exp-role">M.S., Electrical and Computer Engineering</div>
+        <div class="exp-keywords">Efficient Deep Learning · Model Compression · Embedded AI</div>
         <div class="exp-desc">Deep learning optimization for embedded models (pruning, quantization). Proposed Double-Stage Weight Sharing, reducing model parameters by 80% while maintaining ~90% accuracy.</div>
       </li>
 
@@ -226,6 +266,11 @@
       <li class="skills-item">
         <span class="skills-label">Expertise</span>
         <span class="skills-value">Multimodal Learning, Generative Models, Deep Learning Optimization, Computer Vision</span>
+      </li>
+
+      <li class="skills-item">
+        <span class="skills-label">Modality</span>
+        <span class="skills-value">Video, Vision, Text, Audio, Point Cloud, ...</span>
       </li>
 
       <li class="skills-item">
